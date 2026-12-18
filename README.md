@@ -6,6 +6,16 @@
 
 ![ClearSend Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Email Polish Studio | 2. Live Diagnostic Warnings |
+| :---: | :---: |
+| ![1. Email Polish Studio](docs/01-overview.png)<br>_Subject line length checker and filler/attachment detector._ | ![2. Live Diagnostic Warnings](docs/02-action.png)<br>_Flags mobile subject truncation (>38 chars) and missing attachments._ |
+
+| 3. One-Click Filler Trimming | 4. Domain Toggle |
+| :---: | :---: |
+| ![3. One-Click Filler Trimming](docs/03-controls.png)<br>_Removes wordy phrases cleanly while preserving your message intent._ | ![4. Domain Toggle](docs/04-result.png)<br>_Enable or disable inline compose nudges anytime._ |
+
 ## Overview
 100% local writing coach inside Gmail, Outlook & LinkedIn flagging walls of text, fillers, passive voice, link safety, and missing attachments. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -56,6 +66,10 @@ content/
   compose_coach.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
